@@ -1,0 +1,11 @@
+{
+  "name": "apple-container",
+  "description": "Operate Apple's container CLI: run/build containers, manage images, networks, volumes, container machines, and the system service",
+  "version": "1.0.0",
+  "author": {
+    "name": "davislinyd"
+  },
+  "license": "MIT",
+  "keywords": ["apple-container", "containers", "docker-alternative", "virtualization", "macos"],
+  "skills": ["./skills/apple-container"]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Container"
+  short_description: "Run and manage containers with Apple's container CLI"
+  default_prompt: "Use $apple-container to start the container service and run a container."

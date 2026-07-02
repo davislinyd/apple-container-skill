@@ -1,0 +1,30 @@
+{
+  "name": "apple-container-skill",
+  "id": "apple-container-skill",
+  "owner": {
+    "name": "davislinyd"
+  },
+  "metadata": {
+    "description": "Skill for operating Apple's container CLI (Linux containers as lightweight per-container VMs on Apple silicon)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apple-container",
+      "source": "./",
+      "description": "Operate Apple's container CLI: run/build containers, manage images, networks, volumes, container machines, and the system service",
+      "version": "1.0.0",
+      "author": {
+        "name": "davislinyd"
+      },
+      "keywords": [
+        "apple-container",
+        "containers",
+        "docker-alternative",
+        "virtualization",
+        "macos"
+      ],
+      "category": "devops"
+    }
+  ]
+}
