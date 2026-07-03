@@ -22,8 +22,10 @@ Not affiliated with or endorsed by Apple. This is a condensed, agent-oriented re
 **Option B — manual copy:**
 ```bash
 git clone https://github.com/davislinyd/apple-container-skill.git
-cp -R apple-container-skill/skills/apple-container ~/.claude/skills/
+mkdir -p ~/.claude/skills
+cp -R apple-container-skill/skills/apple-container ~/.claude/skills/apple-container
 ```
+> The `mkdir -p` matters most if this is your **first** Claude Code skill install — if `~/.claude/skills/` doesn't exist yet, `cp -R` treats it as a rename target and dumps the skill's files flat into `~/.claude/skills/` instead of nesting them under `~/.claude/skills/apple-container/`, which breaks skill discovery.
 
 ### Codex CLI
 
@@ -35,8 +37,11 @@ Install the skill from https://github.com/davislinyd/apple-container-skill/tree/
 **Option B — manual copy:**
 ```bash
 git clone https://github.com/davislinyd/apple-container-skill.git
-cp -R apple-container-skill/skills/apple-container ~/.codex/skills/
+mkdir -p ~/.codex/skills
+cp -R apple-container-skill/skills/apple-container ~/.codex/skills/apple-container
 ```
+> Same reasoning as above: the `mkdir -p` mainly matters for a first-time Codex skill install, where `~/.codex/skills/` doesn't exist yet.
+
 Restart Codex afterward to pick up the new skill.
 
 ### Both at once
